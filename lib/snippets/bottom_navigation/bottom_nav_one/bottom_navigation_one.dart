@@ -1,17 +1,17 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_snippets/snippets/bottom_navigation/bottom_nav_data.dart';
-import 'package:flutter_snippets/snippets/bottom_navigation/bottom_nav_item.dart';
+import 'package:flutter_snippets/snippets/bottom_navigation/bottom_nav_one/bottom_nav_one_data.dart';
+import 'package:flutter_snippets/snippets/bottom_navigation/bottom_nav_one/bottom_nav_one_item.dart';
 
 const bottomNavBgColor = Color(0xFF17203A);
 
-class BottomNavigation extends StatefulWidget {
-  const BottomNavigation({super.key});
+class BottomNavigationOne extends StatefulWidget {
+  const BottomNavigationOne({super.key});
 
   @override
-  State<BottomNavigation> createState() => _BottomNavigationState();
+  State<BottomNavigationOne> createState() => _BottomNavigationOneState();
 }
 
-class _BottomNavigationState extends State<BottomNavigation> {
+class _BottomNavigationOneState extends State<BottomNavigationOne> {
   int selectedNavIndex = 0;
   List<String> pages = ["Home", "Wallet", "Market Place", "Profile"];
 
@@ -42,10 +42,10 @@ class _BottomNavigationState extends State<BottomNavigation> {
             ]
           ),
           child: Row(
-            mainAxisAlignment: MainAxisAlignment.spaceBetween,
+            mainAxisAlignment: MainAxisAlignment.spaceBetween, // Expanded widget can be wrapped around BottomNavOneItem, and mainAxisAlignment removed
             children: 
-              List.generate(bottomNavItems.length, (index) => BottomNavItem(
-                navIcon: bottomNavItems[index].icon,
+              List.generate(bottomNavOneItems.length, (index) => BottomNavOneItem(
+                navIcon: bottomNavOneItems[index].icon,
                 onTap: () => onSelect(index),
                 isActive: selectedNavIndex == index,
               )

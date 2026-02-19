@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 
-class NavItemModel {
+class NavOneItemModel {
   final String label;
   final IconData icon;
 
-  NavItemModel({required this.label, required this.icon});
+  NavOneItemModel({required this.label, required this.icon});
 }

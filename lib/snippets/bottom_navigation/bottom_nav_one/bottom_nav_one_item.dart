@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
-class BottomNavItem extends StatelessWidget {
-  const BottomNavItem({super.key, required this.navIcon, required this.isActive, required this.onTap});
+class BottomNavOneItem extends StatelessWidget {
+  const BottomNavOneItem({super.key, required this.navIcon, required this.isActive, required this.onTap});
 
   final IconData navIcon;
   final bool isActive;
